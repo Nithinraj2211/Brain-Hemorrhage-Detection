@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="/static/uploads/{{ image }}" class="preview">
+
+    <div class="card">
+        <h2>🧠 SVM Model</h2>
+        <p><b>Prediction:</b> {{ svm_class }}</p>
+        <p><b>Confidence:</b> {{ svm_conf }}%</p>
+    </div>
+
+    <div class="card">
+        <h2>🤖 GAN </h2>
+        <p><b>Prediction:</b> {{ gan_class }}</p>
+        <p><b>Confidence:</b> {{ gan_conf }}%</p>
+    </div>
+
+    <a href="/" class="btn">Try Another Image</a>
+
+</div>
+
+</body>
+</html>

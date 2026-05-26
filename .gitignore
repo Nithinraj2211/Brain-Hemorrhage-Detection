@@ -1,0 +1,22 @@
+# Virtual environments - never push these
+venv/
+venv310/
+
+# ML/DL dataset folders
+ML/
+DL/
+
+# Model files
+models/
+*.h5
+*.pkl
+*.model
+*.weights
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
